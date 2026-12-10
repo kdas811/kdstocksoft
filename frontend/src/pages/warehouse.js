@@ -30,7 +30,7 @@ const Warehouse = () => {
     ];
 
     const rowsPerPage = 10;
-    const API_URL = 'https://kdstocksoft.onrender.com/warehouse';
+    const API_URL = 'https://kdstocksoft-u9z1.onrender.com/warehouse';
 
     useEffect(() => {
         // Fetch user info from localStorage

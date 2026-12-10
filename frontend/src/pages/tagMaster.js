@@ -27,7 +27,7 @@ const TagMaster = () => {
     ];
 
     const rowsPerPage = 10;
-    const API_URL = 'https://kdstocksoft.onrender.com/tag';
+    const API_URL = 'https://kdstocksoft-u9z1.onrender.com/tag';
 
     useEffect(() => {
         // Fetch user info from localStorage

@@ -27,7 +27,7 @@ const SalutationMaster = () => {
     ];
 
     const rowsPerPage = 10;
-    const API_URL = 'https://kdstocksoft.onrender.com/salutation';
+    const API_URL = 'https://kdstocksoft-u9z1.onrender.com/salutation';
 
     useEffect(() => {
         // Fetch user info from localStorage

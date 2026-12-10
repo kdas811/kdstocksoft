@@ -19,7 +19,7 @@ const BankMaster = () => {
     const [activeStates, setActiveStates] = useState({});
     const tableHeaders = ["Bank", "Address", "Branch", "Edit", "Active"];
     const rowsPerPage = 10;
-    const API_URL = 'https://kdstocksoft.onrender.com/bank';
+    const API_URL = 'https://kdstocksoft-u9z1.onrender.com/bank';
 
     useEffect(() => {
         fetchBanks();

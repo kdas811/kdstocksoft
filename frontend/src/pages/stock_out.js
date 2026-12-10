@@ -15,7 +15,7 @@ import {
   Badge,
 } from "react-bootstrap";
 
-const API_URL = "https://kdstocksoft.onrender.com/stock-out";
+const API_URL = "https://kdstocksoft-u9z1.onrender.com/stock-out";
 
 const PURPOSE_OPTIONS = [
   { value: "", label: "Select Purpose" },
@@ -262,7 +262,7 @@ const StockOut = () => {
       const fetchSuggestions = async () => {
         try {
           const response = await axios.get(
-            `https://kdstocksoft.onrender.com/company-search?query=${companyQuery}`,
+            `https://kdstocksoft-u9z1.onrender.com/company-search?query=${companyQuery}`,
           );
           setCompanySuggestions(response.data);
         } catch (error) {
@@ -285,7 +285,7 @@ const StockOut = () => {
       const fetchSuggestions = async () => {
         try {
           const response = await axios.get(
-            `https://kdstocksoft.onrender.com/stock-search?query=${productQuery}`,
+            `https://kdstocksoft-u9z1.onrender.com/stock-search?query=${productQuery}`,
           );
           setProductSuggestions(
             Array.isArray(response.data)

@@ -11,7 +11,7 @@ const Stocksummary = () => {
 
     useEffect(() => {
         // Fetch stock summary data from API
-        fetch('https://kdstocksoft.onrender.com/stock-summary', {
+        fetch('https://kdstocksoft-u9z1.onrender.com/stock-summary', {
             method: 'GET',
             headers: {
                 'Content-Type': 'application/json',

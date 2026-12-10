@@ -33,10 +33,10 @@ import {
 import { MdInventory, MdReport } from "react-icons/md";
 import { IoMdTrendingUp, IoMdTrendingDown } from "react-icons/io";
 
-const API_STOCK = "https://kdstocksoft.onrender.com/stock-dashboard";
-const API_STOCKIN = "https://kdstocksoft.onrender.com/stock-in-dashboard";
-const API_STOCKOUT = "https://kdstocksoft.onrender.com/stock-out-dashboard";
-const API_LOWSTOCK = "https://kdstocksoft.onrender.com/low-stock";
+const API_STOCK = "https://kdstocksoft-u9z1.onrender.com/stock-dashboard";
+const API_STOCKIN = "https://kdstocksoft-u9z1.onrender.com/stock-in-dashboard";
+const API_STOCKOUT = "https://kdstocksoft-u9z1.onrender.com/stock-out-dashboard";
+const API_LOWSTOCK = "https://kdstocksoft-u9z1.onrender.com/low-stock";
 const monthNames = [
   "Jan",
   "Feb",

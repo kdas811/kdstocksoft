@@ -35,7 +35,7 @@ function Login() {
     e.preventDefault();
 
     try {
-      const res = await axios.post("https://kdstocksoft.onrender.com/login", {
+      const res = await axios.post("https://kdstocksoft-u9z1.onrender.com/login", {
         username: username.trim(),
         // password: SHA256(password).toString(),
         password: password,
@@ -131,7 +131,7 @@ function Login() {
     });
 
     try {
-      const res = await axios.post("https://kdstocksoft.onrender.com/newuser", {
+      const res = await axios.post("https://kdstocksoft-u9z1.onrender.com/newuser", {
         username: trimmedUsername,
         tempPassword,
         department: null,
@@ -186,7 +186,7 @@ function Login() {
     }
 
     try {
-      const res = await axios.post("https://kdstocksoft.onrender.com/check-user-exists", {
+      const res = await axios.post("https://kdstocksoft-u9z1.onrender.com/check-user-exists", {
         username: trimmedEmail,
       });
 
@@ -213,7 +213,7 @@ function Login() {
   };
 
   const handleVerifyOtp = async () => {
-    const res = await axios.post("https://kdstocksoft.onrender.com/verify-otp", {
+    const res = await axios.post("https://kdstocksoft-u9z1.onrender.com/verify-otp", {
       username: forgotEmail.trim(),
       otp,
     });
@@ -250,7 +250,7 @@ function Login() {
     }
 
     try {
-      await axios.post("https://kdstocksoft.onrender.com/reset-password", {
+      await axios.post("https://kdstocksoft-u9z1.onrender.com/reset-password", {
         Username: email,
         OldPassword: "", // No old password required for forgot flow
         NewPassword: resetNewPassword,

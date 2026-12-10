@@ -27,7 +27,7 @@ const DesignationMaster = () => {
     ];
 
     const rowsPerPage = 10;
-    const API_URL = 'https://kdstocksoft.onrender.com/designation';
+    const API_URL = 'https://kdstocksoft-u9z1.onrender.com/designation';
 
     useEffect(() => {
         // Fetch user info from localStorage

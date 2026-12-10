@@ -40,7 +40,7 @@ const ProductInOut = () => {
     setLoadingProducts(true);
 
     try {
-      const res = await axios.get("https://kdstocksoft.onrender.com/product-search", {
+      const res = await axios.get("https://kdstocksoft-u9z1.onrender.com/product-search", {
         params: { query: value },
       });
 
@@ -77,7 +77,7 @@ const ProductInOut = () => {
 
     try {
       const res = await axios.get(
-        "https://kdstocksoft.onrender.com/product-movement-search",
+        "https://kdstocksoft-u9z1.onrender.com/product-movement-search",
         {
           params: { prodId },
         },
